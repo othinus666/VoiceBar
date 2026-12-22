@@ -1,0 +1,12 @@
+{
+  "name":"voicebar-tasks",
+  "displayName":"VoiceBar · 任务失败提示",
+  "version":"1.0.0",
+  "publisher":"local-voicebar",
+  "description":"仅在 VS Code 任务进程异常返回时发送本地事件，零内容传输。",
+  "engines":{"vscode":"^1.85.0"},
+  "extensionKind":["ui"],
+  "activationEvents":["onStartupFinished"],
+  "main":"./extension.js",
+  "capabilities":{"untrustedWorkspaces":{"supported":false}}
+}

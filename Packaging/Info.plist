@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<plist version="1.0"><dict>
+<key>NSAccessibilityUsageDescription</key><string>识别通知中心新横幅及 iPhone 来源，播放本机语音。</string>
+<key>CFBundleIconFile</key><string>VoiceBar.icns</string>
+<key>CFBundleExecutable</key><string>VoiceBar</string>
+<key>CFBundleName</key><string>VoiceBar</string>
+<key>CFBundleIdentifier</key><string>local.voicebar.VoiceBar</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>CFBundleShortVersionString</key><string>1.1.9</string>
+<key>CFBundleVersion</key><string>15</string>
+<key>CFBundleDevelopmentRegion</key><string>zh_CN</string>
+<key>LSMinimumSystemVersion</key><string>14.0</string>
+<key>LSUIElement</key><true/>
+<key>LSMultipleInstancesProhibited</key><true/>
+<key>NSHighResolutionCapable</key><true/>
+</dict></plist>
